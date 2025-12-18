@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../utils/routes.dart';
 
 class LoginPage extends StatelessWidget {
   final VoidCallback onBack;
@@ -69,7 +70,13 @@ class LoginPage extends StatelessWidget {
                                 width: double.infinity,
                                 height: 50,
                                 child: ElevatedButton.icon(
-                                  onPressed: () {},
+                                  onPressed: () {
+                                    Navigator.pushReplacementNamed(
+                                      context,
+                                      AppRoutes.home,
+                                    );
+                                  },
+
                                   icon: Image.asset(
                                     "assets/images/google.png",
                                     height: 22,

@@ -1,5 +1,4 @@
 class AppRoutes {
-  static const String pager = '/';
-  static const String intro = '/intro';
-  static const String login = '/login';
+  static const pager = '/';
+  static const home = '/home';
 }
