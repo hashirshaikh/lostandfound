@@ -7,7 +7,6 @@ import 'pages/home_page.dart';
 void main() {
   runApp(const LostAndFoundApp());
 }
-
 class LostAndFoundApp extends StatelessWidget {
   const LostAndFoundApp({super.key});
 

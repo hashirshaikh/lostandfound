@@ -6,7 +6,9 @@ class LostFoundItem {
   final String category;
   final bool isFound;
 
-
+  final String contact;
+  final String? description;
+  final String? imagePath;
   LostFoundItem({
     required this.title,
     required this.location,
@@ -14,5 +16,8 @@ class LostFoundItem {
     required this.author,
     required this.category,
     required this.isFound,
+    required this.contact,
+    this.description,
+    this.imagePath,
   });
 }

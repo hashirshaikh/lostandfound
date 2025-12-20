@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:lostandfound/pages/your_found_items_page.dart';
+import 'package:lostandfound/pages/your_lost_items_page.dart';
 import '../data/dummy_items.dart';
 import '../widgets/item_card.dart';
 import '../utils/routes.dart';
+import 'add_item_page.dart';
+
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -81,21 +85,23 @@ class _HomePageState extends State<HomePage>
             ),
 
             ListTile(
-              leading:
-              const Icon(Icons.check_circle_outline, color: Colors.blue),
-              title: const Text('Your Found Items'),
-              onTap: () {
-                Navigator.pop(context);
-                // later: navigate to found items page
-              },
-            ),
-
-            ListTile(
-              leading: const Icon(Icons.search_off, color: Colors.orange),
+              leading: const Icon(Icons.search),
               title: const Text('Your Lost Items'),
               onTap: () {
-                Navigator.pop(context);
-                // later: navigate to lost items page
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const YourLostItemsPage()),
+                );
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.check_circle),
+              title: const Text('Your Found Items'),
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const YourFoundItemsPage()),
+                );
               },
             ),
 
@@ -204,7 +210,13 @@ class _HomePageState extends State<HomePage>
         ),
         icon: const Icon(Icons.add_circle_outline),
         label: const Text('Add an Item'),
-        onPressed: () {},
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const AddItemPage()),
+          );
+        },
+
       ),
     );
   }
